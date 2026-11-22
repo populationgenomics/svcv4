@@ -1,0 +1,3 @@
+# Workflows decide what CI can do with the credentials it holds, so a change to them needs a code owner's review.
+# Repository admins may merge without it.
+/.github/ @lgruen-cpg @folded

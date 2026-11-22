@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments (uv creates .venv)
+.venv/
+
+# Build and packaging artefacts
+/build/
+/dist/
+*.egg-info/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment and secrets. .env.example holds placeholder values only, so it may be committed.
+.env
+.env.*
+!.env.example
+.envrc
+.direnv/
+
+# Claude Code: one person's own settings and notes
+**/.claude/settings.local.json
+CLAUDE.local.md
+
+# macOS
+.DS_Store
